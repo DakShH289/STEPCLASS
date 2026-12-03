@@ -23,7 +23,7 @@ class PlacementRecord {
     }
 }
 
-public class WEEK6Q1 {
+public class WEEK6
 
     public static void main(String[] args) {
 
@@ -42,7 +42,7 @@ public class WEEK6Q1 {
         // Print each record
         for (int i = 0; i < records.length; i++) {
 
-            records[i].printRecord();
+            records[i].printRecord()
         }
     }
 }
